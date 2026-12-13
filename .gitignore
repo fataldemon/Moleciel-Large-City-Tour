@@ -1,0 +1,8 @@
+/build/
+/release/*.mp4
+/audio/stems/
+/audio/Garthra-v12-noon.wav
+/scene/Garthra-v12-projection.npz
+__pycache__/
+*.pyc
+.venv/
